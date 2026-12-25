@@ -1,0 +1,6 @@
+data/
+models/
+results/
+experiments/
+__pycache__/
+*.pyc
